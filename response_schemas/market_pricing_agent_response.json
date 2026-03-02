@@ -1,0 +1,62 @@
+{
+  "agent_name": "Market & Pricing Agent",
+  "agent_id": "69a574b2fb71bf48d3bc1eac",
+  "description": "Researches current market rate trends, carrier appetite shifts, and loss ratio benchmarks to produce a data-backed pricing outlook.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "market_date": "string",
+    "market_overview": "string",
+    "coverage_pricing": [
+      {
+        "coverage_line": "string",
+        "market_trend": "string",
+        "rate_change_range": "string",
+        "carrier_appetite": "string",
+        "benchmark_loss_ratio": "string",
+        "premium_estimate_low": "string",
+        "premium_estimate_high": "string",
+        "confidence_level": "string",
+        "key_factors": ["string"]
+      }
+    ],
+    "recommended_carriers": [
+      {
+        "carrier_name": "string",
+        "appetite_rating": "string",
+        "strengths": ["string"],
+        "target_lines": ["string"]
+      }
+    ],
+    "market_summary": "string",
+    "pricing_outlook": "string"
+  },
+  "example_response": {
+    "market_date": "sample string",
+    "market_overview": "sample string",
+    "coverage_pricing": [
+      {
+        "coverage_line": "sample string",
+        "market_trend": "sample string",
+        "rate_change_range": "sample string",
+        "carrier_appetite": "sample string",
+        "benchmark_loss_ratio": "sample string",
+        "premium_estimate_low": "sample string",
+        "premium_estimate_high": "sample string",
+        "confidence_level": "sample string",
+        "key_factors": ["sample string"]
+      }
+    ],
+    "recommended_carriers": [
+      {
+        "carrier_name": "sample string",
+        "appetite_rating": "sample string",
+        "strengths": ["sample string"],
+        "target_lines": ["sample string"]
+      }
+    ],
+    "market_summary": "sample string",
+    "pricing_outlook": "sample string"
+  }
+}

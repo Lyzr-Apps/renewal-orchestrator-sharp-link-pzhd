@@ -1,0 +1,94 @@
+{
+  "agent_name": "Post-Bind Agent",
+  "agent_id": "69a5750190d5dd3396dc842b",
+  "description": "Generates binder documents, certificate templates, invoicing summaries, and archives all renewal documents.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "policy_number": "string",
+    "bind_date": "string",
+    "carrier": "string",
+    "binder_document": {
+      "named_insured": "string",
+      "policy_period": "string",
+      "effective_date": "string",
+      "coverage_summary": [
+        {
+          "line": "string",
+          "limit": "string",
+          "deductible": "string",
+          "premium": "string"
+        }
+      ],
+      "special_conditions": ["string"]
+    },
+    "invoicing": {
+      "total_premium": "string",
+      "commission_amount": "string",
+      "taxes_and_fees": "string",
+      "payment_terms": "string",
+      "installments": [
+        {
+          "due_date": "string",
+          "amount": "string"
+        }
+      ]
+    },
+    "compliance_archive": {
+      "document_count": "number",
+      "archive_id": "string",
+      "compliance_checklist": [
+        {
+          "item": "string",
+          "status": "string"
+        }
+      ]
+    },
+    "emails_sent": ["string"],
+    "status": "string"
+  },
+  "example_response": {
+    "policy_number": "sample string",
+    "bind_date": "sample string",
+    "carrier": "sample string",
+    "binder_document": {
+      "named_insured": "sample string",
+      "policy_period": "sample string",
+      "effective_date": "sample string",
+      "coverage_summary": [
+        {
+          "line": "sample string",
+          "limit": "sample string",
+          "deductible": "sample string",
+          "premium": "sample string"
+        }
+      ],
+      "special_conditions": ["sample string"]
+    },
+    "invoicing": {
+      "total_premium": "sample string",
+      "commission_amount": "sample string",
+      "taxes_and_fees": "sample string",
+      "payment_terms": "sample string",
+      "installments": [
+        {
+          "due_date": "sample string",
+          "amount": "sample string"
+        }
+      ]
+    },
+    "compliance_archive": {
+      "document_count": 0,
+      "archive_id": "sample string",
+      "compliance_checklist": [
+        {
+          "item": "sample string",
+          "status": "sample string"
+        }
+      ]
+    },
+    "emails_sent": ["sample string"],
+    "status": "sample string"
+  }
+}

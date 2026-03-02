@@ -1,0 +1,90 @@
+{
+  "agent_name": "Pipeline Monitor Agent",
+  "agent_id": "69a57532c127aac6679366cc",
+  "description": "Scans all active renewals, checks SLA timers against current stage durations, flags overdue items, triggers escalation notifications to team leads, and generates daily pipeline summary.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "scan_timestamp": "string",
+    "total_active_renewals": "number",
+    "renewals_by_stage": {
+      "data_collection": "number",
+      "analysis": "number",
+      "submission": "number",
+      "quoting": "number",
+      "post_bind": "number"
+    },
+    "sla_status": {
+      "red_count": "number",
+      "amber_count": "number",
+      "green_count": "number",
+      "red_items": [
+        {
+          "policy": "string",
+          "client": "string",
+          "stage": "string",
+          "days_overdue": "number",
+          "action_required": "string"
+        }
+      ],
+      "amber_items": [
+        {
+          "policy": "string",
+          "client": "string",
+          "stage": "string",
+          "days_remaining": "number",
+          "risk_note": "string"
+        }
+      ]
+    },
+    "upcoming_expirations": {
+      "next_7_days": "number",
+      "next_14_days": "number",
+      "next_30_days": "number"
+    },
+    "daily_summary": "string",
+    "escalation_emails_sent": "number"
+  },
+  "example_response": {
+    "scan_timestamp": "sample string",
+    "total_active_renewals": 0,
+    "renewals_by_stage": {
+      "data_collection": 0,
+      "analysis": 0,
+      "submission": 0,
+      "quoting": 0,
+      "post_bind": 0
+    },
+    "sla_status": {
+      "red_count": 0,
+      "amber_count": 0,
+      "green_count": 0,
+      "red_items": [
+        {
+          "policy": "sample string",
+          "client": "sample string",
+          "stage": "sample string",
+          "days_overdue": 0,
+          "action_required": "sample string"
+        }
+      ],
+      "amber_items": [
+        {
+          "policy": "sample string",
+          "client": "sample string",
+          "stage": "sample string",
+          "days_remaining": 0,
+          "risk_note": "sample string"
+        }
+      ]
+    },
+    "upcoming_expirations": {
+      "next_7_days": 0,
+      "next_14_days": 0,
+      "next_30_days": 0
+    },
+    "daily_summary": "sample string",
+    "escalation_emails_sent": 0
+  }
+}

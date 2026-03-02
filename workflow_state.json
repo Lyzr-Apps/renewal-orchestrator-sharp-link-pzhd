@@ -1,0 +1,79 @@
+{
+  "agents": {
+    "data_request_agent": {
+      "agent_id": "69a57500059a4ee7c52aae19",
+      "name": "Data Request Agent",
+      "has_schedule": true,
+      "schedule_id": "69a5753325d4d77f73300b20",
+      "schedule": {
+        "cron_expression": "0 8 * * *",
+        "timezone": "America/New_York",
+        "message": "Scan all active policies and identify any renewals hitting the 120-day window. For each identified renewal, compose and send structured data request emails to the respective clients with coverage-line-specific document requirements.",
+        "is_active": false
+      },
+      "tools": ["GMAIL_SEND_EMAIL", "GMAIL_FETCH_EMAILS", "GMAIL_REPLY_TO_THREAD"],
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "data_ingestion_agent": {
+      "agent_id": "69a57500152e7c89c6797c45",
+      "name": "Data Ingestion & Validation Agent",
+      "tools": ["GMAIL_SEND_EMAIL"],
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "exposure_analysis_agent": {
+      "agent_id": "69a574b27bebcb2b62436e51",
+      "name": "Exposure Analysis Agent",
+      "is_sub_agent": true,
+      "manager_agent_id": "69a57532bea5c1e41fb859a0",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "market_pricing_agent": {
+      "agent_id": "69a574b2fb71bf48d3bc1eac",
+      "name": "Market & Pricing Agent",
+      "is_sub_agent": true,
+      "manager_agent_id": "69a57532bea5c1e41fb859a0",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "analysis_coordinator": {
+      "agent_id": "69a57532bea5c1e41fb859a0",
+      "name": "Analysis Coordinator",
+      "is_manager": true,
+      "sub_agents": ["69a574b27bebcb2b62436e51", "69a574b2fb71bf48d3bc1eac"],
+      "sub_agent_names": ["Exposure Analysis Agent", "Market & Pricing Agent"],
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "submission_quoting_agent": {
+      "agent_id": "69a5750190d5dd3396dc8429",
+      "name": "Submission & Quoting Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "post_bind_agent": {
+      "agent_id": "69a5750190d5dd3396dc842b",
+      "name": "Post-Bind Agent",
+      "tools": ["GMAIL_SEND_EMAIL"],
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "pipeline_monitor_agent": {
+      "agent_id": "69a57532c127aac6679366cc",
+      "name": "Pipeline Monitor Agent",
+      "has_schedule": true,
+      "schedule_id": "69a5753925d4d77f73300b21",
+      "schedule": {
+        "cron_expression": "0 8 * * *",
+        "timezone": "America/New_York",
+        "message": "Perform daily pipeline scan. Review all active renewals, check SLA compliance for each stage, flag overdue items, generate escalation emails for RED items, and produce the daily pipeline summary digest. Send summary to the team distribution list.",
+        "is_active": false
+      },
+      "tools": ["GMAIL_SEND_EMAIL"],
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  }
+}

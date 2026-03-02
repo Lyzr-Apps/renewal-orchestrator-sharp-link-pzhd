@@ -1,0 +1,70 @@
+{
+  "agent_name": "Analysis Coordinator",
+  "agent_id": "69a57532bea5c1e41fb859a0",
+  "description": "Coordinates exposure analysis and market benchmarking sub-agents, aggregates results into a unified pricing outlook report for broker review.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_title": "string",
+    "executive_summary": "string",
+    "renewal_difficulty_rating": "number",
+    "recommended_strategy": "string",
+    "exposure_summary": [
+      {
+        "coverage_line": "string",
+        "exposure_change": "string",
+        "market_trend": "string",
+        "combined_impact": "string",
+        "risk_level": "string"
+      }
+    ],
+    "premium_budget": {
+      "low_estimate": "string",
+      "mid_estimate": "string",
+      "high_estimate": "string",
+      "prior_year_premium": "string",
+      "projected_change_percent": "string"
+    },
+    "client_talking_points": [
+      "string"
+    ],
+    "carrier_recommendations": [
+      "string"
+    ],
+    "risk_alerts": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "report_title": "sample string",
+    "executive_summary": "sample string",
+    "renewal_difficulty_rating": 0,
+    "recommended_strategy": "sample string",
+    "exposure_summary": [
+      {
+        "coverage_line": "sample string",
+        "exposure_change": "sample string",
+        "market_trend": "sample string",
+        "combined_impact": "sample string",
+        "risk_level": "sample string"
+      }
+    ],
+    "premium_budget": {
+      "low_estimate": "sample string",
+      "mid_estimate": "sample string",
+      "high_estimate": "sample string",
+      "prior_year_premium": "sample string",
+      "projected_change_percent": "sample string"
+    },
+    "client_talking_points": [
+      "sample string"
+    ],
+    "carrier_recommendations": [
+      "sample string"
+    ],
+    "risk_alerts": [
+      "sample string"
+    ]
+  }
+}

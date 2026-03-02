@@ -1,0 +1,78 @@
+{
+  "agent_name": "Submission & Quoting Agent",
+  "agent_id": "69a5750190d5dd3396dc8429",
+  "description": "Recommends target carriers, auto-generates submission packages, and builds quote comparison matrices.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "mode": "string",
+    "policy_number": "string",
+    "recommended_carriers": [
+      {
+        "carrier_name": "string",
+        "fit_score": "number",
+        "rationale": "string",
+        "target_lines": ["string"]
+      }
+    ],
+    "submission_package": {
+      "named_insured": "string",
+      "policy_period": "string",
+      "lines_of_coverage": ["string"],
+      "submission_narrative": "string",
+      "loss_summary": "string",
+      "risk_highlights": ["string"]
+    },
+    "quote_comparison": {
+      "carriers_compared": "number",
+      "comparison_matrix": [
+        {
+          "carrier": "string",
+          "total_premium": "string",
+          "coverage_breadth": "string",
+          "deductibles": "string",
+          "key_exclusions": ["string"],
+          "overall_rating": "string"
+        }
+      ],
+      "recommended_option": "string",
+      "recommendation_narrative": "string"
+    }
+  },
+  "example_response": {
+    "mode": "sample string",
+    "policy_number": "sample string",
+    "recommended_carriers": [
+      {
+        "carrier_name": "sample string",
+        "fit_score": 0,
+        "rationale": "sample string",
+        "target_lines": ["sample string"]
+      }
+    ],
+    "submission_package": {
+      "named_insured": "sample string",
+      "policy_period": "sample string",
+      "lines_of_coverage": ["sample string"],
+      "submission_narrative": "sample string",
+      "loss_summary": "sample string",
+      "risk_highlights": ["sample string"]
+    },
+    "quote_comparison": {
+      "carriers_compared": 0,
+      "comparison_matrix": [
+        {
+          "carrier": "sample string",
+          "total_premium": "sample string",
+          "coverage_breadth": "sample string",
+          "deductibles": "sample string",
+          "key_exclusions": ["sample string"],
+          "overall_rating": "sample string"
+        }
+      ],
+      "recommended_option": "sample string",
+      "recommendation_narrative": "sample string"
+    }
+  }
+}

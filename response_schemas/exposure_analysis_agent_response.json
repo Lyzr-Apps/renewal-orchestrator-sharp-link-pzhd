@@ -1,0 +1,58 @@
+{
+  "agent_name": "Exposure Analysis Agent",
+  "agent_id": "69a574b27bebcb2b62436e51",
+  "description": "Performs year-over-year exposure comparison across coverage lines, identifies material changes in risk profile.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "policy_number": "string",
+    "analysis_date": "string",
+    "coverage_analyses": [
+      {
+        "coverage_line": "string",
+        "prior_year_exposure": "string",
+        "current_year_exposure": "string",
+        "change_percent": "number",
+        "material_changes": ["string"],
+        "risk_trajectory": "string",
+        "underwriter_flags": ["string"]
+      }
+    ],
+    "loss_history": {
+      "total_claims_prior": "number",
+      "total_claims_current": "number",
+      "loss_ratio_prior": "number",
+      "loss_ratio_current": "number",
+      "trend_assessment": "string",
+      "notable_claims": ["string"]
+    },
+    "overall_risk_assessment": "string",
+    "key_findings": ["string"]
+  },
+  "example_response": {
+    "policy_number": "sample string",
+    "analysis_date": "sample string",
+    "coverage_analyses": [
+      {
+        "coverage_line": "sample string",
+        "prior_year_exposure": "sample string",
+        "current_year_exposure": "sample string",
+        "change_percent": 0,
+        "material_changes": ["sample string"],
+        "risk_trajectory": "sample string",
+        "underwriter_flags": ["sample string"]
+      }
+    ],
+    "loss_history": {
+      "total_claims_prior": 0,
+      "total_claims_current": 0,
+      "loss_ratio_prior": 0,
+      "loss_ratio_current": 0,
+      "trend_assessment": "sample string",
+      "notable_claims": ["sample string"]
+    },
+    "overall_risk_assessment": "sample string",
+    "key_findings": ["sample string"]
+  }
+}

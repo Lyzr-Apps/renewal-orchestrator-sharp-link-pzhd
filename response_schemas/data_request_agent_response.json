@@ -1,0 +1,42 @@
+{
+  "agent_name": "Data Request Agent",
+  "agent_id": "69a57500059a4ee7c52aae19",
+  "description": "Composes structured data request emails per coverage line and sends to clients 120 days before expiry.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "client_name": "string",
+    "policy_number": "string",
+    "expiry_date": "string",
+    "coverage_lines": [
+      {
+        "line_name": "string",
+        "required_documents": ["string"],
+        "deadline": "string",
+        "priority": "string"
+      }
+    ],
+    "email_subject": "string",
+    "email_body": "string",
+    "email_status": "string",
+    "follow_up_date": "string"
+  },
+  "example_response": {
+    "client_name": "sample string",
+    "policy_number": "sample string",
+    "expiry_date": "sample string",
+    "coverage_lines": [
+      {
+        "line_name": "sample string",
+        "required_documents": ["sample string"],
+        "deadline": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "email_subject": "sample string",
+    "email_body": "sample string",
+    "email_status": "sample string",
+    "follow_up_date": "sample string"
+  }
+}

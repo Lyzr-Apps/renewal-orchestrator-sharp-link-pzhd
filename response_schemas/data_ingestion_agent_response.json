@@ -1,0 +1,50 @@
+{
+  "agent_name": "Data Ingestion & Validation Agent",
+  "agent_id": "69a57500152e7c89c6797c45",
+  "description": "Ingests uploaded client documents, normalizes data by coverage line, validates completeness, flags gaps, and auto-generates follow-up emails.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "policy_number": "string",
+    "client_name": "string",
+    "documents_processed": "number",
+    "coverage_lines": [
+      {
+        "line_name": "string",
+        "completeness_percent": "number",
+        "required_fields": "number",
+        "filled_fields": "number",
+        "missing_items": ["string"],
+        "data_quality_flags": ["string"],
+        "status": "string"
+      }
+    ],
+    "overall_completeness": "number",
+    "gaps_found": "number",
+    "follow_up_required": "boolean",
+    "follow_up_email": "string",
+    "validation_summary": "string"
+  },
+  "example_response": {
+    "policy_number": "sample string",
+    "client_name": "sample string",
+    "documents_processed": 0,
+    "coverage_lines": [
+      {
+        "line_name": "sample string",
+        "completeness_percent": 0,
+        "required_fields": 0,
+        "filled_fields": 0,
+        "missing_items": ["sample string"],
+        "data_quality_flags": ["sample string"],
+        "status": "sample string"
+      }
+    ],
+    "overall_completeness": 0,
+    "gaps_found": 0,
+    "follow_up_required": false,
+    "follow_up_email": "sample string",
+    "validation_summary": "sample string"
+  }
+}
